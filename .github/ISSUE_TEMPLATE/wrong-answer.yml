@@ -1,0 +1,50 @@
+name: "🐞 Report a wrong answer"
+description: "A menu that doesn't exist, an outdated setting, a wrong spec, a fix that broke something"
+title: "[Wrong answer] "
+labels: ["wrong-answer"]
+body:
+  - type: input
+    id: software
+    attributes:
+      label: "Software, version and edition"
+      placeholder: "Premiere 26.0 on macOS, Resolve 21 free on Windows…"
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: "Type of problem"
+      options:
+        - Menu, setting or node that doesn't exist
+        - Outdated information (changed in a newer version)
+        - Wrong value or spec
+        - Wrong free/paid or platform information
+        - Fix didn't work or made it worse
+        - Missing backup warning or unsafe advice
+        - Wrong interface label in my language
+        - Made a creative decision it shouldn't
+        - Too long or too vague
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: "What it said"
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: "What's correct (with a source if you have one)"
+    validations:
+      required: true
+  - type: dropdown
+    id: tool
+    attributes:
+      label: "Tool"
+      options:
+        - Claude (claude.ai / app)
+        - Claude Code
+        - ChatGPT
+        - Other

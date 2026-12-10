@@ -1,0 +1,39 @@
+name: "🛠️ Improve a discipline or program"
+description: "A guide is missing something, a program is missing, or something isn't how it's really done"
+title: "[Discipline] "
+labels: ["discipline"]
+body:
+  - type: input
+    id: discipline
+    attributes:
+      label: "Discipline or program"
+      placeholder: "Compositing in Nuke, DMX lighting, 3D printing, Substance Painter…"
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: "Type of proposal"
+      options:
+        - Improve an existing guide
+        - Add a program gotcha
+        - Add a new discipline
+        - Add a version change (old tutorials)
+    validations:
+      required: true
+  - type: textarea
+    id: experience
+    attributes:
+      label: "Your experience in this field"
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "Proposal"
+      description: "Common problems and fixes, workflow, gotchas, specs…"
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: "Official sources"
+      description: "Manual pages, release notes or vendor specs that support it."

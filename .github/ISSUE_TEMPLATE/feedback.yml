@@ -1,0 +1,53 @@
+name: "💬 Share your experience"
+description: "Tell us how it went using the Technical Director Skill"
+title: "[Feedback] "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for trying the Technical Director Skill! The more specific you are, the more useful it is.
+  - type: dropdown
+    id: tool
+    attributes:
+      label: "Tool"
+      options:
+        - Claude (claude.ai / app)
+        - Claude Code
+        - ChatGPT
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: software
+    attributes:
+      label: "Software and version"
+      placeholder: "Blender 4.5, DaVinci Resolve 21 free, Unity 6…"
+  - type: dropdown
+    id: situation
+    attributes:
+      label: "What did you use it for?"
+      multiple: true
+      options:
+        - How to do something
+        - Error or crash
+        - Bad render or export
+        - Performance
+        - Delivery specs or checklist
+        - Checking a file
+        - Old tutorial
+        - Choosing tools or gear
+        - Learning a tool
+  - type: textarea
+    id: good
+    attributes:
+      label: "What worked well"
+  - type: textarea
+    id: bad
+    attributes:
+      label: "What could be better"
+  - type: textarea
+    id: conversation
+    attributes:
+      label: "Conversation (optional)"
+      description: "Paste or summarize it, removing anything private."
